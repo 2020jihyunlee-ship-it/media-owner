@@ -1,0 +1,36 @@
+:root:root:root {
+  color-scheme: light;
+  --color-bg: #fcfbf7;
+  --color-surface: #ffffff;
+  --color-surface-2: #f7f7f2;
+  --color-text: #303631;
+  --color-text-2: #505950;
+  --color-muted: #667067;
+  --color-border: #dedfd5;
+  --color-border-strong: #c0c8bb;
+  --color-primary: #ffcf59;
+  --color-primary-fg: #3e3624;
+  --color-primary-strong: #526f3d;
+  --color-primary-weak: #eff6e5;
+  --color-accent: #477a9b;
+  --color-accent-fg: #ffffff;
+  --color-success: #53783c;
+  --color-warning: #885d16;
+  --color-danger: #a44738;
+  --color-info: #447493;
+  --chart-1: #a8cc83;
+  --chart-2: #f3ca65;
+  --chart-3: #9bcbe5;
+  --chart-4: #f0bc98;
+  --chart-5: #9ebfa2;
+  --tint-1: #edf3de;
+  --tint-2: #e9f4fa;
+  --tint-3: #fff4ce;
+  --focus-ring: #537b43;
+  --prompt-mark: #699653;
+  --gradient-hero: linear-gradient(100deg, #f2f8ed 0%, #e6f3ee 36%, #d9edf1 72%, #cde9f3 100%);
+  --gradient-hero-fg: var(--color-text);
+  --glass-bg: var(--color-surface);
+  --glass-border: var(--color-border);
+  --scanline: none;
+}

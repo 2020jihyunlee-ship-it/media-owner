@@ -1,0 +1,71 @@
+.dialog.dialog-wide {
+  width: min(calc(100% - 32px), 724px);
+  padding: clamp(18px, 4vw, 26px);
+}
+.dialog-wide > .dialog-heading {
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-border);
+}
+.family-settings { display: grid; gap: 22px; }
+.settings-family {
+  padding: 16px 18px;
+  border: 1px solid color-mix(in srgb, var(--chart-1) 50%, var(--color-border));
+  border-radius: var(--radius-lg);
+  background: var(--color-primary-weak);
+}
+.settings-family-heading, .settings-family-title, .settings-family-manage,
+.settings-members li, .settings-foot, .settings-foot span, .settings-foot button {
+  display: flex;
+  align-items: center;
+}
+.settings-family-heading, .settings-foot { justify-content: space-between; gap: 6px; }
+.settings-family-title { gap: 8px; }
+.settings-family-title > svg { color: var(--color-primary-strong); }
+.settings-family-title h3 { font-size: 17px; letter-spacing: -.04em; }
+.family-count { color: var(--color-primary-strong); font-size: 13px; }
+.settings-family-manage {
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--color-primary-strong);
+  font-size: 13px;
+  font-weight: 650;
+}
+.settings-family-manage:hover, .settings-foot button:hover { text-decoration: underline; }
+.settings-members { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; margin: 6px 0 0; padding: 0; }
+.settings-members li {
+  gap: 7px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 5px 9px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  font-size: 14px;
+}
+.settings-empty { padding-top: 5px; color: var(--color-text-2); line-height: 1.7; word-break: keep-all; }
+.settings-foot { border-top: 1px solid var(--color-border); padding-top: 8px; }
+.settings-foot span { gap: 6px; color: var(--color-muted); font-size: 12px; }
+.settings-foot button {
+  gap: 5px;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-2);
+  font-size: 13px;
+}
+@media (min-width: 640px) {
+  .header-actions .settings-trigger { margin-left: -14px; }
+}
+@media (max-width: 639px) {
+  .header-actions .header-help { display: none; }
+  .settings-family { padding: 10px 12px 14px; }
+  .family-settings { gap: 18px; }
+  .settings-family-manage { font-size: 12px; }
+}
+@media (max-width: 359px) {
+  .settings-family-heading { flex-wrap: wrap; }
+}
